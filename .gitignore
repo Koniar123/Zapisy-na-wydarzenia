@@ -1,0 +1,28 @@
+# zależności
+node_modules/
+
+# buildy Next.js
+.next/
+.next-test/
+out/
+
+# baza danych (tworzona automatycznie przy starcie)
+data/*.db
+data/*.db-*
+
+# zmienne środowiskowe – NIGDY nie trafiają do repozytorium
+.env
+.env.local
+.env.*.local
+
+# wyniki testów Playwright
+test-results/
+playwright-report/
+blob-report/
+
+# system / edytor
+.DS_Store
+*.log
+.vscode/
+.idea/
+.vs/
